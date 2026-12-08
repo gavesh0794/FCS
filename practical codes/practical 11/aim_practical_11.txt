@@ -1,0 +1,7 @@
+AIM : To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Provision and configure an Ubuntu Linux virtual machine instance in Google Cloud Compute Engine.
+- Connect to a cloud VM securely via browser SSH and verify system resources.
+- Execute directory, file, memory, disk, and kernel inspection commands (free -h, df -h, uname -a).

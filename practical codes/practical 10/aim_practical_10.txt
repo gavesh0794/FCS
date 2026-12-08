@@ -1,0 +1,7 @@
+AIM : To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Differentiate between IaaS, PaaS, and SaaS cloud service models with practical examples.
+- Compare Public, Private, Hybrid, and Community cloud deployment models.
+- Demonstrate core cloud workflows using Google Compute Engine, Google App Engine, and Google Docs.

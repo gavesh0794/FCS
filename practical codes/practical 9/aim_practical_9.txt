@@ -1,0 +1,10 @@
+AIM : To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Create and configure a remote repository on GitHub using the web interface.
+- Link a local Git repository to a remote tracking server using git remote add.
+- Publish local commits to a remote branch using git push and set upstream tracking with -u.
+- Clone a remote repository to create a local working copy using git clone.
+- Synchronize local branches with remote updates using git fetch and git pull.
+- Inspect and manage remote connections using git remote -v.

@@ -1,0 +1,16 @@
+AIM : Installation: Configuration & Customization of Linux; Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program; Time stamping, Automating the execution using Makefile
+
+Learning outcome :
+a) Installation: Configuration & Customization of Linux
+1. Prepare the Environment: Download and install Oracle VM VirtualBox and a Linux ISO file (e.g., Ubuntu).
+2. Configure the Virtual Machine: Create a new VM instance with appropriate hardware settings (allocated RAM, CPU cores, and virtual disk size).
+3. Execute the OS Installation: Boot from the ISO image, complete the Linux setup wizard, and configure initial user credentials.
+4. Verify Functionality: Launch the Linux VM, verify basic system settings, and enable VirtualBox Guest Additions for smooth screen scaling and clipboard integration.
+
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+By the end of this module, students will be able to:
+- Explain the role and modular structure (Frontend, Middle-end, Backend) of the GCC compiler system.
+- Identify and differentiate the four sequential stages of compilation (Preprocessing, Compilation, Assembly, and Linking).
+- Execute terminal commands using key GCC flags (-E, -S, -c, -o, -Wall) to control build outputs.
+- Inspect intermediate build files (.i, .s, .o) to diagnose translation issues and understand code transformation.
+- Run generated binaries in a Linux/Unix environment and check process exit codes.

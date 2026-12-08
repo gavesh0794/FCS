@@ -1,0 +1,7 @@
+AIM : To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Explain host-guest virtualization architecture using Oracle VM VirtualBox.
+- Create and configure an Ubuntu-Lab virtual machine with allocated RAM, VDI storage, and ISO media.
+- Verify guest Linux environment functionality by executing terminal commands inside Ubuntu-Lab.

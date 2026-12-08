@@ -1,0 +1,8 @@
+AIM : To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Navigate the Linux directory tree using absolute and relative pathnames with pwd, cd, and ls.
+- Perform standard file and directory management tasks, including creation (touch, mkdir), copying (cp), moving/renaming (mv), and removal (rm, rmdir).
+- Inspect and analyze text file contents using whole-file output (cat), paginated viewing (less), and head/tail viewing (head, tail).
+- Retrieve command documentation and syntax assistance directly from the terminal using man, whatis, info, and --help flags.

@@ -1,0 +1,9 @@
+AIM : Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Identify the current working directory path using pwd (in both logical and physical modes).
+- Navigate the filesystem tree efficiently using standard shortcuts and path arguments with cd.
+- Construct nested directory structures and set default directory permissions using mkdir.
+- Remove empty single and nested directory trees safely using rmdir.
+- Apply command-line options (-p, -m, -v, -L, -P) to control directory operations.

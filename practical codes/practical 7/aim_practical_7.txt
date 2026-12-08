@@ -1,0 +1,9 @@
+AIM : To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Distinguish between local, staged, and committed file states within the Git workflow.
+- Install and configure Git on Linux, macOS, or Windows environments.
+- Initialize a new Git repository (git init) and verify repository tracking status (git status).
+- Stage and commit project changes using git add and git commit with meaningful commit messages.
+- Inspect repository history using git log with various formatting flags (--oneline, --stat, --graph).

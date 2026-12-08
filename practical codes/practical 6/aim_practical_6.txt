@@ -1,0 +1,8 @@
+AIM : Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyze how memory is allocated and utilized by running processes.
+
+Learning outcome :
+By the end of this lab, students will be able to:
+- Interpret system-wide memory metrics (total, available, used, buffers, page cache, swap) using free and vmstat.
+- Differentiate between Virtual Memory Size (VIRT), Resident Set Size (RSS), and Shared Memory (SHR) in process execution environments.
+- Explain how malloc() uses brk() / sbrk() for small heap allocations and mmap() for large anonymous memory mappings.
+- Inspect process address space maps using /proc/<PID>/maps and pmap.
